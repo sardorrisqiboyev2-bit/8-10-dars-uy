@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop UI</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Remix Icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100">
+
+<!-- HEADER -->
+<header class="bg-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto">
+
+        <div class="flex items-center justify-between py-5 px-6">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-2">
+                <div class="w-11 h-11 rounded-xl bg-blue-600 flex items-center justify-center text-white text-2xl font-bold">
+                    S
+                </div>
+
+                <h1 class="text-3xl font-bold text-gray-800">
+                    Shop
+                </h1>
+            </div>
+
+            <!-- Menu -->
+            <nav class="hidden lg:flex gap-10 text-gray-700 font-semibold">
+
+                <a href="#" class="hover:text-blue-600 duration-300">Home</a>
+
+                <a href="#" class="hover:text-blue-600 duration-300">Products</a>
+
+                <a href="#" class="hover:text-blue-600 duration-300">Categories</a>
+
+                <a href="#" class="hover:text-blue-600 duration-300">About</a>
+
+                <a href="#" class="hover:text-blue-600 duration-300">Contact</a>
+
+            </nav>
+
+            <!-- Search -->
+            <div class="hidden md:flex items-center bg-gray-100 rounded-full px-4 py-2 w-80">
+
+                <i class="ri-search-line text-gray-500"></i>
+
+                <input
+                class="bg-transparent outline-none px-3 w-full"
+                type="text"
+                placeholder="Search product...">
+
+            </div>
+
+            <!-- Icons -->
+            <div class="flex items-center gap-5">
+
+                <button class="relative">
+
+                    <i class="ri-heart-3-line text-3xl text-gray-700 hover:text-red-500 duration-300"></i>
+
+                    <span class="absolute cart-like  -top-2 -right-2 bg-red-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">
+                        0
+                    </span>
+
+                </button>
+
+                <button class="relative">
+
+                    <i class="ri-shopping-cart-2-line text-3xl text-gray-700 hover:text-blue-600 duration-300"></i>
+
+                    <span class="absolute cart-count -top-2 -right-2 bg-blue-600 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">
+                        0
+                    </span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+</header>
+
+<!-- PRODUCTS -->
+<section class="max-w-7xl mx-auto py-10 px-6">
+
+    <h2 class="text-3xl font-bold mb-8">
+        Popular Products
+    </h2>
+
+    <div class="cards grid grid-cols-4 gap-8">
+   
+    
+    </div>
+
+</section>
+<script src="./main.js"></script>
+</body>
+</html>
