@@ -4,21 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shop UI</title>
+   <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
 
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Remix Icon -->
+    
     <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
 </head>
 <body class="bg-gray-100">
 
-<!-- HEADER -->
-<header class="bg-white shadow-lg sticky top-0 z-50">
+
+<header class="bg-gray-500 shadow-lg sticky top-0 z-50">
     <div class="max-w-7xl mx-auto">
 
         <div class="flex items-center justify-between py-5 px-6">
 
-            <!-- Logo -->
+           
             <div class="flex items-center gap-2">
                 <div class="w-11 h-11 rounded-xl bg-blue-600 flex items-center justify-center text-white text-2xl font-bold">
                     S
@@ -29,22 +30,21 @@
                 </h1>
             </div>
 
-            <!-- Menu -->
+          
             <nav class="hidden lg:flex gap-10 text-gray-700 font-semibold">
 
                 <a href="#" class="hover:text-blue-600 duration-300">Home</a>
 
-                <a href="#" class="hover:text-blue-600 duration-300">Products</a>
-
+               
+<a href="#" class="profile flex items-center gap-2"></a>
                 <a href="#" class="hover:text-blue-600 duration-300">Categories</a>
 
                 <a href="#" class="hover:text-blue-600 duration-300">About</a>
 
-                <a href="#" class="hover:text-blue-600 duration-300">Contact</a>
-
+              
             </nav>
 
-            <!-- Search -->
+           
             <div class="hidden md:flex items-center bg-gray-100 rounded-full px-4 py-2 w-80">
 
                 <i class="ri-search-line text-gray-500"></i>
@@ -56,16 +56,70 @@
 
             </div>
 
-            <!-- Icons -->
+            
             <div class="flex items-center gap-5">
 
-                <button class="relative">
+                
+                    
+<button
+data-modal-target="authentication-modal"
+data-modal-toggle="authentication-modal"
+type="button">
+    <img src="./account_circle_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="" class="max-w-[50px] h-[40px]">
+</button>
 
-                    <i class="ri-heart-3-line text-3xl text-gray-700 hover:text-red-500 duration-300"></i>
+<div id="authentication-modal" tabindex="-1" aria-hidden="true" class="  hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full">
+    <div class="bacdrop-blur-[50px] bg-gray-300  relative p-4 w-full max-w-md max-h-full">
+        
+        <div class="relative bg-neutral-primary-soft border border-default rounded-base shadow-sm p-4 md:p-6">
+        
+            <div class="flex items-center justify-between border-b border-default pb-4 md:pb-5">
+                <h3 class="text-lg font-medium text-heading">
+                    Sign in to our platform
+                </h3>
+                <button type="button" class="text-body bg-transparent hover:bg-neutral-tertiary hover:text-heading rounded-base text-sm w-9 h-9 ms-auto inline-flex justify-center items-center" data-modal-hide="authentication-modal">
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+                    <span class="sr-only">Close modal</span>
+                </button>
+            </div>
+           
+            <form
+          action="
+       "
+          class="form grid grid-cols-2 gap-[15px] p-[30px] w-full max-w-[500px] mx-auto bg-gray-600 bacdrop-blur-[60px] rounded-[20px] outline-none"
+        >
+          <input required
+            class="shadow-lg hover:shadow-blue-500/30 hover:shadow-2xl hover:-translate-y-3 transition-all duration-300     p-[15px] px-[5px] bg-white border-[2px] text-blue-500 rounded-[10px] border-xl border-red-500 outline-none"
+            type="text"
+            placeholder="ismni kiriting"
+          />
+          <input required
+            class=" shadow-lg hover:shadow-blue-500/30 hover:shadow-2xl hover:-translate-y-3 transition-all duration-300 p-[15px] px-[50px] bg-white border-[2px] text-blue-500 rounded-[10px] border-xl border-red-500 outline-none"
+            type="text"
+            placeholder="familyani kiriting"
+          />
+          <input required
+            class="shadow-lg hover:shadow-blue-500/30 hover:shadow-2xl hover:-translate-y-3 transition-all duration-300   p-[15px] px-[50px] bg-white border-[2px] text-blue-500 rounded-[10px] border-xl border-red-500 outline-none"
+            type="number"
+            placeholder="yoshni kiriting"
+          />
+        
+         
+          <input required
+            class="shadow-lg hover:shadow-blue-500/30 hover:shadow-2xl hover:-translate-y-3 transition-all duration-300   p-[15px] px-[50px] bg-white border-[2px] text-blue-500 rounded-[10px] border-xl border-red-500 outline-none"
+            type="text"
+            placeholder="Rasmni kiriting"
+          />
+          <button type="submit"
+            class="  bg-blue-500 from-blue-600 to-violet-600 text-white font-semibold hover:from-violet-600 hover:to-pink-600 hover:scale-105 transition-all duration-300  h-[50px] text-black  rounded-[10px] p-[10px] px-[5px]"
+          >jonatish</button>
+        </form>
+        </div>
+    </div>
+</div> 
 
-                    <span class="absolute cart-like  -top-2 -right-2 bg-red-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">
-                        0
-                    </span>
+                  
+                   
 
                 </button>
 
@@ -79,14 +133,14 @@
 
                 </button>
 
-            </div>
+           
 
         </div>
 
     </div>
 </header>
 
-<!-- PRODUCTS -->
+
 <section class="max-w-7xl mx-auto py-10 px-6">
 
     <h2 class="text-3xl font-bold mb-8">
@@ -99,6 +153,8 @@
     </div>
 
 </section>
-<script src="./main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+<script src="./js/main.js"></script>
 </body>
 </html>
